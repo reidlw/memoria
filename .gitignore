@@ -1,0 +1,40 @@
+# Memoria Monorepo
+
+# macOS
+.DS_Store
+
+# Swift / Xcode
+*.xcodeproj/*
+!*.xcodeproj/project.pbxproj
+!*.xcodeproj/xcshareddata/
+xcuserdata/
+*.xcworkspace/*
+!*.xcworkspace/contents.xcworkspacedata
+DerivedData/
+.swiftpm/
+.build/
+Packages/
+*.xcuserstate
+.netrc
+
+# Python / Backend
+backend/.venv/
+backend/venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/.env
+backend/.python-version
+backend/*.log
+
+# Database (for Phase 3)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# API Keys (if stored in files)
+*.env
+config.json
+secrets.json
